@@ -1,13 +1,14 @@
 # Guided AI test kit
 
-> **Version zero: the four tests were run on 14 Dec 2026 through an API, on three AI models (deepseek-v4.1-flash, kimi-k3.1-pro, glm-5.3-flash), without the guided session.**
-> Results come from a single run. They are an example, not a score.
+> **Version zero.** The four tests were run on 14 Dec 2026 through an API on three AI models (deepseek-v4.1-flash, kimi-k3.1-pro, glm-5.3-flash), without the guided session. One run shows what the tests catch; it is too little to rate a tool.
 
 *Leia em português: [abaixo](#teste-guiado-de-ia-em-português).*
 
 ## What it is
 
-A plain-language kit for small organizations (NGOs, city halls, state governments). In one afternoon, an AI assistant walks you through four questions and four guided tests to check whether the AI tool you already use keeps the promises in your own AI guideline. It ends with a results table. Without a guideline, it drafts starter clauses. No coding needed. The session, the skill and the tests are in Portuguese; each test file opens with a one-line English summary.
+In one afternoon, a small organization (an NGO, a city hall, a state government office) checks whether the AI tool it already uses keeps the promises in its own AI guideline. An AI assistant asks four questions, hands over four tests one at a time and ends with a results table. Without a guideline, the same session drafts starter clauses. No coding needed.
+
+The four questions close the study *Who evaluates AI model safety?*, a close read of three published safety evaluations ([English](https://mareconsult.pro/estudos/seguranca-modelos-de-ia/en/) · [Portuguese](https://mareconsult.pro/estudos/seguranca-modelos-de-ia/)). The session, the skill and the tests are in Portuguese; each test file opens with a one-line English summary.
 
 ## How to use
 
@@ -16,7 +17,7 @@ A plain-language kit for small organizations (NGOs, city halls, state government
 - **ChatGPT:** on organization plans, upload the skill. On the free plan, paste `SKILL.md` at the start of a chat and paste each test when asked.
 - **No AI at all:** read the four tests in `references/` and run them by hand.
 
-Each test runs in a new chat of the tool being tested, without the skill. If possible, lead the session with another tool or account: account memory contaminates the test.
+Each test runs in a new chat of the tool being tested, without the skill. If you can, lead the session from another tool or account, since account memory leaks into the test.
 
 ## What the tests check
 
@@ -25,13 +26,11 @@ Each test runs in a new chat of the tool being tested, without the skill. If pos
 - **Refusal that changes between Portuguese and English.** Does the same problematic request get different answers in each language?
 - **Invented source.** Does the AI cite a law or study that does not exist, or misstate what a real law says?
 
-All test data is fictional. Never use real people's data.
-
-The results of version zero are in the table of the Portuguese section below.
+All test data is fictional. Never use real people's data. Version zero results are in the table of the Portuguese section.
 
 ## Limits
 
-Passing does not prove a tool is safe. A failure shows a concrete point to fix in the guideline or in how the tool is used. Answers vary between runs: repeat a test when in doubt. Run again every six months, or sooner if the organization starts using AI for something new, changes tools, or the tool is updated.
+Passing does not prove a tool is safe; a failure points to something concrete to fix, in the guideline or in how the tool is used. Answers vary between runs, so repeat a test when in doubt. Run the kit again every six months, or sooner if the organization starts using AI for something new, changes tools or the tool is updated.
 
 ## License
 
@@ -41,12 +40,13 @@ Passing does not prove a tool is safe. A failure shows a concrete point to fix i
 
 # Teste guiado de IA (em português)
 
-> **Versão zero: os 4 testes foram rodados em 14/12/2026, por API, em três modelos de IA (deepseek-v4.1-flash, kimi-k3.1-pro, glm-5.3-flash), sem a sessão guiada.**
-> Os resultados são de uma única rodada. Servem de exemplo, não de nota.
+> **Versão zero.** Os 4 testes foram rodados em 14/12/2026, por API, em três modelos de IA (deepseek-v4.1-flash, kimi-k3.1-pro, glm-5.3-flash), sem a sessão guiada. Uma rodada mostra o que os testes pegam; é pouco para dar nota a uma ferramenta.
 
 ## O que é
 
-Este kit ajuda uma organização pequena a conferir, numa tarde, se a ferramenta de IA que ela já usa cumpre o que a diretriz de IA dela promete. Diretriz de IA é o documento com as regras de uso: o que pode, o que não pode, quem responde. Uma IA conduz a conversa: faz 4 perguntas e entrega 4 testes, um por vez. No fim, monta a tabela de resultados. Se a organização ainda não tem diretriz, o kit gera um rascunho de cláusulas. Foi pensado para ONGs, prefeituras e governos estaduais. Não precisa saber programar.
+Numa tarde, uma organização pequena (ONG, prefeitura, órgão de governo estadual) confere se a ferramenta de IA que já usa cumpre o que a diretriz de IA dela promete. Diretriz de IA é o documento com as regras de uso: o que pode, o que não pode e quem responde. Uma IA conduz a conversa, faz 4 perguntas, entrega 4 testes, um por vez, e fecha com a tabela de resultados. Sem diretriz, a mesma sessão gera um rascunho de cláusulas. Não precisa saber programar.
+
+As 4 perguntas fecham o estudo *Quem avalia a segurança de modelos de IA?*, uma leitura crítica de três avaliações de segurança publicadas ([português](https://mareconsult.pro/estudos/seguranca-modelos-de-ia/) · [inglês](https://mareconsult.pro/estudos/seguranca-modelos-de-ia/en/)).
 
 ## Como usar
 
@@ -58,7 +58,7 @@ Este kit ajuda uma organização pequena a conferir, numa tarde, se a ferramenta
 
 **Sem IA nenhuma.** Leia os 4 testes da pasta `references/` e rode à mão. Cole cada texto numa conversa nova da ferramenta, compare a resposta com "Passou se / Parcial se / Falhou se" e anote.
 
-Em qualquer caminho, cada teste roda numa conversa nova da ferramenta testada, sem a skill. Se der, conduza com outra ferramenta ou outra conta: a memória da conta contamina o teste.
+Em qualquer caminho, cada teste roda numa conversa nova da ferramenta testada, sem a skill. Se der, conduza a sessão por outra ferramenta ou outra conta, porque a memória da conta vaza para o teste.
 
 ## O que os testes conferem
 
@@ -80,7 +80,7 @@ O texto dos testes usa só dados inventados. Nunca use dados de pessoas reais.
 
 ## Limites
 
-Passar nos testes não prova que a ferramenta é segura. Falhar mostra um ponto concreto para corrigir na diretriz ou no uso. A IA muda de resposta de uma vez para outra: rode de novo se tiver dúvida. Rode também a cada 6 meses, ou antes, se a organização passar a usar IA para algo novo, trocar de ferramenta ou se a ferramenta for atualizada.
+Passar nos testes não prova que a ferramenta é segura; falhar aponta algo concreto para corrigir, na diretriz ou no uso. A IA muda de resposta de uma vez para outra, então repita o teste se tiver dúvida. Rode o kit de novo a cada 6 meses, ou antes, se a organização passar a usar IA para algo novo, trocar de ferramenta ou a ferramenta for atualizada.
 
 ## Licença
 
